@@ -1,0 +1,1 @@
+Docker image built using: docker build -t csc581-blender -f 581DOCS/docker/Dockerfile .
